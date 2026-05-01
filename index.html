@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio focused on production LLM systems, knowledge extraction, RAG, agentic workflows, and domain-modeled AI applications."
+    />
+    <title>Dev Kumar | AI Systems Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-backdrop" aria-hidden="true"></div>
+    <div class="data-scan" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <div class="nav-links" aria-label="Primary navigation">
+          <a href="#systems">Systems</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </div>
+        <a class="nav-action" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">LLM systems / domain reasoning / production AI</p>
+            <h1>
+              I turn messy documents into
+              <span id="dynamicText" class="dynamic-text">typed intelligence.</span>
+            </h1>
+            <p class="hero-lede">
+              AI systems engineer building production-grade extraction, retrieval, agentic orchestration, and
+              decision-support systems. I care about the layer after the demo: schemas, evals, citations, guardrails,
+              traces, and workflow impact that people can trust.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+
+          <div class="ai-console reveal" aria-label="AI system console">
+            <div class="console-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="console-body">
+              <div class="console-row active">
+                <span>ingest</span>
+                <strong>PDF / JSON / XML / API</strong>
+              </div>
+              <div class="console-row">
+                <span>extract</span>
+                <strong>Pydantic + JSON Schema</strong>
+              </div>
+              <div class="console-row">
+                <span>ground</span>
+                <strong>hybrid retrieval + citations</strong>
+              </div>
+              <div class="console-row">
+                <span>reason</span>
+                <strong>LLM tools + deterministic rules</strong>
+              </div>
+              <div class="console-row">
+                <span>measure</span>
+                <strong>evals + traces + p95 latency</strong>
+              </div>
+            </div>
+            <div class="confidence-panel">
+              <span>confidence</span>
+              <div class="meter"><i></i></div>
+              <strong>guarded output ready</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="Impact highlights">
+        <div class="metric">
+          <strong>35%</strong>
+          <span>accuracy lift</span>
+        </div>
+        <div class="metric">
+          <strong>60%</strong>
+          <span>manual screening reduction</span>
+        </div>
+        <div class="metric">
+          <strong>99.9%</strong>
+          <span>AI service uptime</span>
+        </div>
+        <div class="metric">
+          <strong>800ms</strong>
+          <span>sub-p95 target reached</span>
+        </div>
+      </section>
+
+      <section id="systems" class="section systems-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Architecture habit</p>
+            <h2>Document intelligence that survives production</h2>
+            <p>
+              I build AI features as systems, not one-off prompts. The useful pattern is simple and demanding:
+              structure the input, make the business object explicit, ground the answer, check the output, and measure
+              what changed for the workflow.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal">
+            <svg class="system-diagram" viewBox="0 0 1160 540" role="img" aria-labelledby="diagramTitle diagramDesc">
+              <title id="diagramTitle">Document-to-decision AI system architecture</title>
+              <desc id="diagramDesc">
+                Diagram showing documents and APIs flowing through extraction, domain modeling, retrieval, reasoning,
+                guardrails, workflow actions, and an evaluation loop.
+              </desc>
+              <defs>
+                <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#33e6d3" />
+                  <stop offset="50%" stop-color="#f4ce57" />
+                  <stop offset="100%" stop-color="#88a8ff" />
+                </linearGradient>
+                <filter id="softGlow">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path
+                class="flow-line"
+                d="M82 266 C202 148, 332 160, 450 256 S690 376, 806 268 S980 160, 1080 244"
+              />
+              <path class="eval-line" d="M805 334 C724 474, 476 478, 388 348" />
+              <path class="guard-line" d="M690 210 C744 112, 918 92, 1016 154" />
+
+              <g class="node cyan" transform="translate(40 204)">
+                <rect width="176" height="124" rx="8" />
+                <text x="88" y="48" text-anchor="middle">Documents</text>
+                <text x="88" y="78" text-anchor="middle">PDF | JSON | XML</text>
+              </g>
+
+              <g class="node yellow" transform="translate(286 118)">
+                <rect width="204" height="136" rx="8" />
+                <text x="102" y="50" text-anchor="middle">Extractor</text>
+                <text x="102" y="82" text-anchor="middle">schema | chunks</text>
+              </g>
+
+              <g class="node green" transform="translate(536 206)">
+                <rect width="228" height="136" rx="8" />
+                <text x="114" y="50" text-anchor="middle">Domain model</text>
+                <text x="114" y="82" text-anchor="middle">entities | rules</text>
+              </g>
+
+              <g class="node blue" transform="translate(822 296)">
+                <rect width="204" height="126" rx="8" />
+                <text x="102" y="48" text-anchor="middle">Grounded answer</text>
+                <text x="102" y="78" text-anchor="middle">citations | actions</text>
+              </g>
+
+              <g class="node pink" transform="translate(912 106)">
+                <rect width="198" height="124" rx="8" />
+                <text x="99" y="48" text-anchor="middle">Guardrails</text>
+                <text x="99" y="78" text-anchor="middle">evals | trace | p95</text>
+              </g>
+
+              <g class="note" transform="translate(282 392)">
+                <rect width="318" height="76" rx="8" />
+                <text x="24" y="32">WORK I ENJOY</text>
+                <text x="24" y="58">make AI output explainable enough to operate</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="craft-grid">
+            <article class="craft-card reveal">
+              <span class="craft-index">01</span>
+              <h3>Typed before trusted</h3>
+              <p>
+                I use schema-first extraction, validation, and domain modeling so LLM output becomes a reliable
+                artifact instead of an unstructured guess.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">02</span>
+              <h3>Grounded by design</h3>
+              <p>
+                Retrieval, citations, re-ranking, and deterministic checks keep generated answers connected to source
+                data and business rules.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">03</span>
+              <h3>Measured like software</h3>
+              <p>
+                Evals, telemetry, tracing, latency budgets, and incident feedback loops help decide whether an AI
+                feature is ready for real users.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Professional experience</p>
+            <h2>AI and product engineering with measurable workflow impact</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Mar 2025 - Present</span>
+                <strong>Sprouts AI</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>AI / Software Engineer</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Built an AI hiring agent in Python/FastAPI as a true LLM system, combining structured extraction
+                    (Pydantic / JSON Schema), retrieval over a domain-modeled candidate graph, and deterministic
+                    reasoning layered on top of LLM outputs, lifting recommendation accuracy 35% across 1K+ daily
+                    queries.
+                  </li>
+                  <li>
+                    Designed knowledge-extraction pipelines that parse semi-structured candidate and JD documents
+                    (JSON/XML/PDF text), normalize them into a typed domain model, and feed downstream decision logic,
+                    replacing a previous prompt-only flow and cutting hallucinated outputs ~60%.
+                  </li>
+                  <li>
+                    Implemented agentic orchestration with tool-use, function calling, and grounded retrieval;
+                    instrumented the system with model evaluation, citation coverage metrics, and OpenTelemetry
+                    tracing, sustaining 99.9% uptime and sub-800ms p95 latency.
+                  </li>
+                  <li>
+                    Drove real workflow impact for recruiters and hiring managers, reducing manual screening 60% and
+                    partnering with product to translate ambiguous business workflows into testable AI/decision-system
+                    requirements.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <strong>Resilience Inc</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Built full-stack Python and React applications powering an enterprise learning platform serving
+                    500K+ monthly requests, modeling domain entities (courses, learners, assessments) into typed
+                    schemas consumed by both UI and downstream services.
+                  </li>
+                  <li>
+                    Engineered Python backend services with FastAPI/Node.js and React frontends, hardened with
+                    JWT/OAuth2, formal contract tests, and Prometheus/Grafana observability, cutting production
+                    incidents 45%.
+                  </li>
+                  <li>
+                    Shipped data-extraction and ingestion pipelines from JSON/XML feeds and external APIs into a
+                    normalized PostgreSQL/Mongo store, reducing data freshness SLA from 4 hours to 20 minutes.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <strong>Tata Steel</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer / IT Project Manager</h3>
+                <ul>
+                  <li>
+                    Digitized enterprise document-driven workflows for 40K+ users, converting paper- and form-based
+                    training, certification, and IRIS processes into machine-readable systems with structured schemas,
+                    cutting manual processing 60%.
+                  </li>
+                  <li>
+                    Architected cloud-native Java/Python microservices and React/Angular front ends for regulated
+                    enterprise workflows, achieving 99.99% uptime and 40% faster API response times across 5+ business
+                    domains.
+                  </li>
+                  <li>
+                    Led a 12-person cross-functional team translating ambiguous business rules into typed domain
+                    models, decision logic, and validated workflows, institutionalizing rigorous code review, automated
+                    testing, and Git/CI discipline.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skill-section">
+        <div class="section-inner skill-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Working set</p>
+            <h2>Stack for trustworthy AI applications</h2>
+          </div>
+          <div class="skill-cloud reveal" aria-label="Technical skills">
+            <span>Python</span>
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>FastAPI</span>
+            <span>Node.js</span>
+            <span>RAG</span>
+            <span>LangChain</span>
+            <span>LangGraph</span>
+            <span>Structured Outputs</span>
+            <span>Pydantic</span>
+            <span>JSON Schema</span>
+            <span>Function Calling</span>
+            <span>Agents</span>
+            <span>Evaluations</span>
+            <span>OpenTelemetry</span>
+            <span>PostgreSQL</span>
+            <span>MongoDB</span>
+            <span>pgvector</span>
+            <span>Pinecone</span>
+            <span>AWS</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected projects</p>
+            <h2>AI products, retrieval systems, data pipelines, and systems depth</h2>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card featured reveal">
+              <div class="project-topline">Commerce AI | RAG | webhooks</div>
+              <h3>AskMyStore</h3>
+              <p>
+                End-to-end knowledge-extraction system that ingests messy JSON/XML store data, normalizes it into a
+                typed schema, embeds it into retrieval, and serves grounded LLM answers for commerce workflows.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Open demo</a>
+                <a class="project-link source-link" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card featured reveal">
+              <div class="project-topline">LangChain | agents | search</div>
+              <h3>LangChain Chat with Search</h3>
+              <p>
+                Agentic chat application using LangChain, tool-use, prompt orchestration, and live retrieval over web
+                and Wikipedia sources to demonstrate composition beyond single-shot prompting.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">Trading | dashboard | signals</div>
+              <h3>TradeSentinel</h3>
+              <p>
+                Market-aware trading dashboard focused on signal visibility, portfolio state, and practical decision
+                support for active monitoring workflows.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Open demo</a>
+                <a class="project-link source-link" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">PySpark | Kafka | AWS</div>
+              <h3>Real-time Stock Market Analysis Pipeline</h3>
+              <p>
+                Streaming data pipeline with Kafka ingestion, PySpark Structured Streaming, and cloud storage layers,
+                emphasizing reliability, freshness, and operational visibility.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">MERN | realtime | MongoDB</div>
+              <h3>STRANGERS</h3>
+              <p>
+                Social platform with event-driven backend behavior, real-time messaging, MongoDB persistence, and
+                JSON-based API design.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">C++ | multicast | market data</div>
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>
+                Low-latency feed-handler work for decoding structured multicast market data with deterministic
+                processing and performance-aware C++.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">OS | scheduling | memory</div>
+              <h3>EXPERIMENTAL OPERATING SYSTEM</h3>
+              <p>
+                Operating-system lab work exploring process control, memory layout, file-system concepts, and system
+                calls through implementation.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">Linux kernel | C | sync</div>
+              <h3>Character Device Driver</h3>
+              <p>
+                Kernel-space character device driver covering module lifecycle, kernel/user I/O, semaphore
+                synchronization, and proc filesystem debugging.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-topline">Hardware | ISA | datapath</div>
+              <h3>16-Bit RISC Processor</h3>
+              <p>
+                Processor design project mapping instruction behavior, datapath control, and hardware execution
+                decisions into a working lab implementation.
+              </p>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-inner research-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Research and learning</p>
+            <h2>Careful comparison builds better systems</h2>
+            <p>
+              My research instinct is the same one I use in AI product work: compare methods, measure behavior, explain
+              the tradeoff, and make the artifact reusable.
+            </p>
+          </div>
+          <div class="research-cards">
+            <article class="research-card reveal">
+              <h3>IEEE Publication</h3>
+              <p>
+                Comparative study of movie recommendation systems using feature engineering and improved error
+                functions across collaborative, content-based, and hybrid methods.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Open paper</a>
+                <a class="project-link source-link" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+            <article class="research-card reveal">
+              <h3>Certificate</h3>
+              <p>
+                Supporting credential linked with the publication and project work, included as verification for the
+                research artifact.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">View certificate</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section close-section">
+        <div class="section-inner close-card reveal">
+          <p class="eyebrow">What keeps pulling me in</p>
+          <h2>AI is most interesting when it has to earn trust from real workflows.</h2>
+          <p>
+            I like the work where a document becomes a schema, a schema becomes a decision, and a decision can be
+            traced back to evidence. That is where AI starts becoming dependable software.
+          </p>
+          <a class="button primary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">View GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Dev Kumar</span>
+      <span>Production AI systems portfolio</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
